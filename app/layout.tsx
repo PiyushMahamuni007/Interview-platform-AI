@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Mona_Sans } from "next/font/google";
 import "./globals.css";
 
-const monaSans = Mona_Sans;({
+const monaSans = Mona_Sans({
   variable: "--font-mona-sans",
   subsets: ["latin"],
 });
@@ -10,7 +10,7 @@ const monaSans = Mona_Sans;({
 
 
 export const metadata: Metadata = {
-  title: "QuestifyAI",
+  title: "Questify_AI",
   description: "Prepare for interview with AI",
 };
 
