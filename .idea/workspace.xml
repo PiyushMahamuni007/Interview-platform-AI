@@ -28,12 +28,12 @@
     &quot;assignee&quot;: &quot;PiyushMahamuni007&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/PiyushMahamuni007/Ai-interview-platform.git&quot;,
-    &quot;accountId&quot;: &quot;5f0a9137-9701-44c4-aa08-8f0e09c47369&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/PiyushMahamuni007/Interview-platform-AI.git",
+    "accountId": "5f0a9137-9701-44c4-aa08-8f0e09c47369"
   }
-}</component>
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/app/layout.tsx" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -137,7 +137,8 @@
       <workItem from="1764784565809" duration="61000" />
       <workItem from="1764784633809" duration="6333000" />
       <workItem from="1765045923304" duration="11713000" />
-      <workItem from="1765101218443" duration="1351000" />
+      <workItem from="1765101218443" duration="1871000" />
+      <workItem from="1765112884722" duration="681000" />
     </task>
     <task id="LOCAL-00001" summary="initial project">
       <option name="closed" value="true" />
