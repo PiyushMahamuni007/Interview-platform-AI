@@ -5,13 +5,13 @@ import {getFirestore} from "firebase/firestore";
 import {env} from "google-logging-utils";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyDEzK1iW9oWbmjEYJW6TJpl2slxiE6wJGU",
-    authDomain: "questifyai-b1f1c.firebaseapp.com",
-    projectId: "questifyai-b1f1c",
-    storageBucket: "questifyai-b1f1c.firebasestorage.app",
-    messagingSenderId: "1020478516942",
-    appId: "1:1020478516942:web:c9a1fc9a8742493bf56a9f",
-    measurementId: "G-Y49PFQ2SJN"
+    apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY!,
+    authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN!,
+    projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID!,
+    storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET!,
+    messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID!,
+    appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID!,
+    measurementId: process.env.NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID!,
 };
 
 // Initialize Firebase
